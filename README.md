@@ -33,7 +33,7 @@ Prerequisites
 Clone and Build
 bash
 
-git clone https://github.com/yourusername/ascii-art-colorizer-go.git
+git clone https://github.com/Domitor12/ascii-art-colorizer-go.git
 cd ascii-art-colorizer-go
 go build -o ascii-color
 
@@ -314,7 +314,7 @@ Contributions are welcome! Here's how you can help:
 Development Setup
 bash
 
-git clone https://github.com/yourusername/ascii-art-colorizer-go.git
+git clone https://github.com/Domitor12/ascii-art-colorizer-go.git
 cd ascii-art-colorizer-go
 go mod init ascii-color
 go build
@@ -327,9 +327,7 @@ Author
 
 VINCENT ONYECHEREM IKENNA
 
-    GitHub: @yourusername
-
-    Email: your.email@example.com
+    GitHub: @domitor12
 
 Acknowledgments
 
