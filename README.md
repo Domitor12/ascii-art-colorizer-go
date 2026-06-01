@@ -320,7 +320,7 @@ This project is open source and available under the MIT License.
 
 **VINCENT ONYECHEREM IKENNA**
 
-- GitHub: [@yourusername](https://github.com/Domitor12)
+- GitHub: [@Domitor12](https://github.com/Domitor12)
 
 ## Acknowledgments
 
